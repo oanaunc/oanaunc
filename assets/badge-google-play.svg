@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="28" role="img" aria-label="GOOGLE PLAY">
+  <title>GOOGLE PLAY</title>
+  <rect width="124" height="28" fill="#202b30"/>
+  <g fill="#fff">
+    <path d="M10 7.75a.75.75 0 0 1 1.12-.65l11 6.25a.75.75 0 0 1 0 1.3l-11 6.25a.75.75 0 0 1-1.12-.65z"/>
+    <text transform="scale(.1)" x="720" y="175" textLength="800" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100" font-weight="bold">GOOGLE PLAY</text>
+  </g>
+</svg>

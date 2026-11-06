@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://oanarinaldi.com"><img src="assets/badge-portfolio.svg" alt="Explore my portfolio"></a>
   <a href="https://apps.apple.com/us/developer/oana-rinaldi/id1709880614"><img src="assets/badge-apps.svg" alt="My apps on the App Store"></a>
+  <a href="https://play.google.com/store/apps/developer?id=Oana+Unciuleanu"><img src="assets/badge-google-play.svg" alt="My apps on Google Play"></a>
   <a href="https://artofcoding.blog/"><img src="assets/badge-blog.svg" alt="Art of Coding blog"></a>
 </p>
 
@@ -96,4 +97,4 @@ Pandas · NumPy · Apache Spark · SQL
 
 ---
 
-**Let's connect:** [Portfolio](https://oanarinaldi.com) · [Contact](https://oanarinaldi.com/index.html#contact) · [App Store](https://apps.apple.com/us/developer/oana-rinaldi/id1709880614)
+**Let's connect:** [Portfolio](https://oanarinaldi.com) · [Contact](https://oanarinaldi.com/index.html#contact) · [App Store](https://apps.apple.com/us/developer/oana-rinaldi/id1709880614) · [Google Play](https://play.google.com/store/apps/developer?id=Oana+Unciuleanu)
