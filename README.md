@@ -20,6 +20,22 @@ I'm a **machine learning engineer, independent app developer, architect and arti
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://oanarinaldi.com/above-the-shadows.html"><img src="assets/above-the-shadows.jpg" alt="Above the Shadows — Léa on the rooftops of Strasbourg at sunrise" width="100%"></a>
+<h3>Above the Shadows</h3>
+<p>Strasbourg, 1788. Léa has until dawn to stop a flood ordered in her dead brother’s name. Run the rooftops, swing over canals and follow the golden swallows.</p>
+<p><strong>3D parkour · Historical mystery · Three.js</strong></p>
+<p><a href="https://oanarinaldi.com/play/above-the-shadows/">Play in your browser</a> · <a href="https://oanarinaldi.com/above-the-shadows.html#trailer">Watch the trailer →</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://oanarinaldi.com/chronicles.html"><img src="assets/chronicles.jpg" alt="Chronicles of the Thirteenth Bell — Mara, the village clockmaker" width="100%"></a>
+<h3>Chronicles of the Thirteenth Bell</h3>
+<p>The ferry returns to Lake Vesper empty. Only Pip, a brass owl, remembers the ferryman’s name. Join Mara, the village clockmaker, to find out why.</p>
+<p><strong>3D exploration · Fantasy mystery · Six districts</strong></p>
+<p><a href="https://oanarinaldi.com/play/chronicles/">Play in your browser</a> · <a href="https://oanarinaldi.com/chronicles.html#trailer">Watch the trailer →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://oanarinaldi.com/archi-tool.html"><img src="assets/archi-tool.jpg" alt="Oanarina Archi Tool showing the Cedar House in a 3D architectural workspace" width="100%"></a>
 <h3>Oanarina Archi Tool</h3>
 <p>Architectural drafting, BIM, 3D modelling and rendering, with a command line and scripting interface for AI agents.</p>
